@@ -57,8 +57,8 @@ svg.ic{width:26px;height:26px;flex:none;stroke:var(--ouro);fill:none;stroke-widt
 .slide{width:1080px;height:1350px}
 /* tela 1: foto inteira + cartão claro */
 #c1 .ph.fundo{inset:0}
-#c1 .ph.fundo img{object-position:50% 12%}
-#c1 .ph.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,26,23,.5) 0,rgba(31,26,23,0) 210px,rgba(31,26,23,0) 640px,rgba(31,26,23,.28) 100%)}
+#c1 .ph.fundo img{object-position:50% 30%}
+#c1 .ph.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,26,23,.62) 0,rgba(31,26,23,.2) 150px,rgba(31,26,23,0) 270px,rgba(31,26,23,0) 640px,rgba(31,26,23,.28) 100%)}
 #c1 .marca{position:absolute;top:56px;left:64px;right:64px;justify-content:space-between;color:#FFFCF7;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 #c1 .marca span{display:flex;align-items:center;gap:14px}
 #c1 .marca .c{color:var(--ouro-c)}
@@ -76,23 +76,22 @@ svg.ic{width:26px;height:26px;flex:none;stroke:var(--ouro);fill:none;stroke-widt
 #c2 .marca{position:absolute;top:54px;left:64px;right:64px;justify-content:space-between;color:var(--tinta)}
 #c2 .marca span{display:flex;align-items:center;gap:14px}
 #c2 .marca .c{color:var(--bronze)}
-#c2 .fotos{position:absolute;top:128px;left:64px;right:64px;height:420px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#c2 .fotos{position:absolute;top:128px;left:64px;right:64px;height:490px;display:grid}
 #c2 .fotos .ph{position:relative;border-radius:26px;box-shadow:0 20px 44px rgba(43,38,34,.15)}
-#c2 .fotos .ph:first-child{border-radius:210px 26px 26px 26px}
-#c2 .fotos .ph:last-child{border-radius:26px 210px 26px 26px}
-#c2 .fotos .ph:first-child img{object-position:50% 52%}
-#c2 .fotos .ph:last-child img{object-position:50% 54%}
-#c2 .txt{position:absolute;top:596px;left:64px;right:64px;text-align:center}
-#c2 h2{font-size:78px}
-#c2 h2 .vibes{display:inline-block;font-size:88px;line-height:.9}
-#c2 ul{list-style:none;margin:34px 8px 0;text-align:left;border-radius:30px;background:rgba(247,241,232,.75);box-shadow:inset 0 0 0 1.5px rgba(176,141,87,.25)}
-#c2 li{display:flex;align-items:center;gap:26px;padding:26px 34px}
+#c2 .fotos .ph{border-radius:245px 245px 26px 26px}
+#c2 .fotos .ph::after{content:"";position:absolute;inset:14px;border-radius:231px 231px 16px 16px;border:1.5px solid rgba(255,252,247,.75);pointer-events:none}
+#c2 .fotos .ph img{object-position:50% 47%}
+#c2 .txt{position:absolute;top:660px;left:64px;right:64px;text-align:center}
+#c2 h2{font-size:72px}
+#c2 h2 .vibes{display:inline-block;font-size:82px;line-height:.9}
+#c2 ul{list-style:none;margin:24px 8px 0;text-align:left;border-radius:30px;background:rgba(247,241,232,.75);box-shadow:inset 0 0 0 1.5px rgba(176,141,87,.25)}
+#c2 li{display:flex;align-items:center;gap:26px;padding:20px 34px}
 #c2 li+li{border-top:1.5px solid rgba(176,141,87,.2)}
 #c2 li .bol{width:68px;height:68px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--papel);box-shadow:0 0 0 1.5px rgba(176,141,87,.4),0 8px 18px rgba(142,110,62,.12)}
 #c2 li .bol svg.ic{width:32px;height:32px}
 #c2 li b{display:block;font-family:Cormorant;font-weight:600;font-size:38px;line-height:1.05}
 #c2 li span{display:block;margin-top:4px;font-size:22px;line-height:1.35;color:var(--tinta-2)}
-#c2 .cta{margin-top:34px}
+#c2 .cta{margin-top:26px}
 #c2 .nota{margin-top:16px;font-size:20px;color:var(--tinta-2)}
 </style></head><body>
 
@@ -120,7 +119,7 @@ svg.ic{width:26px;height:26px;flex:none;stroke:var(--ouro);fill:none;stroke-widt
 
 <!-- CARROSSEL: TELA 1 -->
 <section id="c1" class="arte slide">
-  <div class="ph fundo"><img src="../fotos/sala-estetica/tratadas/sala-2412.jpg" alt=""></div>
+  <div class="ph fundo"><img src="../fotos/sala-estetica/tratadas/sala-2402.jpg" alt=""></div>
   <div class="marca"><span><img src="simbolo-claro-transp.svg" alt="">STUDIO LA ROCHA</span><span class="c">MAUÁ - SP</span></div>
   <div class="cartao">
     <span class="selo"><i></i>Pronta para usar</span>
@@ -138,8 +137,7 @@ svg.ic{width:26px;height:26px;flex:none;stroke:var(--ouro);fill:none;stroke-widt
   <i class="canto a"></i><i class="canto b"></i><i class="canto c"></i><i class="canto d"></i>
   <div class="marca"><span><img src="simbolo-colorido.svg" alt="">STUDIO LA ROCHA</span><span class="c">MAUÁ - SP</span></div>
   <div class="fotos">
-    <div class="ph"><img src="../fotos/sala-estetica/tratadas/sala-2402.jpg" alt=""></div>
-    <div class="ph"><img src="../fotos/sala-estetica/tratadas/sala-2401.jpg" alt=""></div>
+    <div class="ph"><img src="../fotos/sala-estetica/tratadas/sala-2412.jpg" alt=""></div>
   </div>
   <div class="txt">
     <h2>Como <span class="vibes">funciona</span></h2>

@@ -39,8 +39,8 @@ https://wa.me/5511967682546?text=Oi%2C%20Sandra%21%20Vim%20pelo%20Instagram%20do
 
 ## Carrossel de 2 telas
 
-1. `carrossel-1-sala-para-locacao.png` (capa: foto da sala + "Veja como funciona")
-2. `carrossel-2-como-funciona.png` (sem aluguel fixo · dias combinados · maca, mesa, água e luz + WhatsApp)
+1. `carrossel-1-sala-para-locacao.png` (capa: foto do lado da janela, `sala-2402`, + "Veja como funciona")
+2. `carrossel-2-como-funciona.png` (foto grande da sala inteira, `sala-2412`, escolhida pelo Kevin em 29/12 + sem aluguel fixo · dias combinados · maca, mesa, água e luz + WhatsApp)
 
 Legenda: a mesma do post (acima). Poste as duas juntas, na ordem 1 → 2.
 
