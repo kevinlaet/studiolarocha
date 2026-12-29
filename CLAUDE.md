@@ -101,6 +101,8 @@ Todo texto (post, story, legenda, folheto, site) passa por esta revisão antes d
 - **Semana 23/11 (para aprovar):** `instagram/semana-2026-11-23/` — Carrossel A "Depois da sessão eu…" (fecha com "Não foi sorte. Foi cuidado."), Carrossel B "Sua pele / respira / de novo." (3 telas cada) e 7 stories seg→dom (apresentação Sandra+Amanda, 3 sinais, enquete, como é a limpeza, novembro lotou, sábado tem horário, R$ 75). Visual "clínica premium" claro: papel, filetes e cantos dourados, vidro, grade fina, Cormorant itálico em dourado. Inspiração de formato: @vibeterapias (frase quebrada em telas); nada copiado. Legendas e textos no `LEIA-ME.md` da pasta.
 - **Estratégia de vendas e crescimento:** `instagram/ESTRATEGIA.md` (5 tipos de post, ritmo, crescimento local, medição, o que não fazer). Seguir como guia de todo conteúdo novo.
 - Bio: `Studio La Rocha | Salão em Mauá` / "Beleza, saúde e bem-estar ✨ / Cabelo · Unhas · Auriculoterapia · Limpeza de pele / Por @sandraaparecida5566 e @amandarochaat / 📍 Mauá - SP · Agende 👇". Trocar o link da bio e do WhatsApp Business para o domínio (HTTPS).
+- **Fotos reais da sala de estética (Kevin, 28/12):** 13 fotos em `instagram/fotos/sala-estetica/` (giradas, sem localização; o `LEIA-ME.md` diz as melhores: 2412 sala inteira, 2402 janela, 2401 detalhe; evitar as de porta aberta e a 2413). Usar nos criativos.
+- **Post "Sala disponível para locação" (28/12):** `instagram/locacao-sala/post-sala-para-locacao.png` (colagem: foto em arco + 2 fotos, cartão claro, botão dourado do WhatsApp do salão). Fonte `fonte/locacao-sala.html` + `exportar-locacao-sala.cjs`; legenda no `LEIA-ME.md` da pasta. Sem preço (o valor ainda não foi definido). Falta a Sandra aprovar e confirmar "água e luz inclusas".
 - Próximo passo estratégico: **dia de fotos** (Sandra + Amanda juntas, retratos individuais, espaço/cadeiras/lavatório/maca, vídeo curto de 10–15s) e então carrossel, Reels e destaques com foto. Perfil só com arte ainda parece "vazio".
 
 ## 8b. Folhetos A5 (`folhetos/`)
@@ -139,7 +141,7 @@ Todo texto (post, story, legenda, folheto, site) passa por esta revisão antes d
 - Enviar às duas as listas de perguntas; criar o acesso da Sandra quando vier o e-mail; combinar o **dia de fotos**.
 - Próximos cartões (reimpressão futura): incluir endereço e o site da Amanda; QR direto no domínio (`amandarochabemestar.com.br/?o=cartao#agendar`; salão: `studiolarocha.com.br/links/?de=cartao`).
 
-**Aguardando a Sandra:** serviços, preços e duração; horários de funcionamento; endereço e ponto de referência; data de inauguração; MEI/CNPJ/alvará/licença sanitária/contador; modelo de aluguel; e-mail do salão; decisão do WhatsApp Business / novo número dela; fotos; aprovação escrita dos posts.
+**Aguardando a Sandra:** aprovar o post da sala para locação e confirmar "água e luz inclusas" e o formato (dia, período ou mês); serviços, preços e duração; horários de funcionamento; endereço e ponto de referência; data de inauguração; MEI/CNPJ/alvará/licença sanitária/contador; modelo de aluguel; e-mail do salão; decisão do WhatsApp Business / novo número dela; fotos; aprovação escrita dos posts.
 
 **Aguardando a Amanda:** uso da maca (quais serviços), como usa o espaço, horários de sábado e fim da promoção de R$ 75, contrato/CNPJ, configurar ntfy, foto.
 
