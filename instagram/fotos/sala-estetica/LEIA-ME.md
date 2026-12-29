@@ -15,3 +15,5 @@
 | `sala-2413` | Maca muito perto (lente aberta, distorce) | Evitar |
 
 Dica para as próximas: guardar celular, notebook e lixeiras antes de fotografar e tirar com a câmera 1x (não a 0,5x).
+
+- `tratadas/sala-2405-recorte.jpg`: a 2405 recortada (sem o balcão com o celular e sem o excesso de chão): maca, carrinho, poltrona e parede rosa. Usada na tela 2 do carrossel da locação.
