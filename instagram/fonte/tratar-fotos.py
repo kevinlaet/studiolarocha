@@ -4,7 +4,7 @@
 import sys, math, numpy as np, cv2
 
 def verticais(img):
-    g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    g = cv2.GaussianBlur(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), (0, 0), 1.6)  # linhas firmes, sem o chiado
     lsd = cv2.createLineSegmentDetector(cv2.LSD_REFINE_STD)
     seg = lsd.detect(g)[0]
     out = []
@@ -70,49 +70,43 @@ def endireita(img, forca=0.7):
 def ss(e0, e1, x):
     t = np.clip((x - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t)
 
-def cor(img):
-    f = img[..., ::-1].astype(np.float32) / 255.0  # RGB
+def cor(f):
+    # f: RGB em ponto flutuante (0..1); tudo sem arredondar até o fim (evita faixas e manchas no teto e nas paredes)
     lum = f @ np.array([.2126, .7152, .0722], np.float32)
-    # branco de referência: o que é claro e quase sem cor (teto, mesa, armário)
     mx, mn = f.max(-1), f.min(-1)
     m = (lum > .62) & (lum < .97) & ((mx - mn) < .12)
     if m.sum() > 2000:
         ref = f[m].mean(0); ganho = ref.mean() / ref
-        ganho = 1 + (ganho - 1) * .7  # tira 70% do tom azulado/amarelado do LED
-        f = f * ganho
-    # um toque quente nos meios-tons e sombras (aconchego), brancos continuam brancos
+        f = f * (1 + (ganho - 1) * .7)   # tira 70% do tom azulado do LED (branco fica branco)
     w = (1 - ss(.7, .95, lum))[..., None]
-    f = f * (1 + w * np.array([.025, .006, -.03], np.float32))
-    f = np.clip(f, 0, 1)
-    # luz: abre sombras, segura os claros (curva suave)
-    f = np.clip(f, 0, 1) ** 0.9
-    f = np.clip((f - .5) * 1.07 + .5 + .015, 0, 1)
-    rgb = (f * 255 + .5).astype(np.uint8)
-    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV).astype(np.float32)
-    s = hsv[..., 1] / 255.0
-    k = ss(.06, .22, s) * (1 - .6 * s)
-    hsv[..., 1] = np.clip(s * (1 + .36 * k), 0, 1) * 255
-    rgb = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2RGB)
-    return rgb[..., ::-1]
+    f = f * (1 + w * np.array([.025, .006, -.03], np.float32))  # um toque quente nos meios-tons
+    f = np.clip(f, 0, 1) ** 0.9                                  # abre as sombras
+    f = np.clip((f - .5) * 1.07 + .5 + .015, 0, 1)               # contraste suave
+    hsv = cv2.cvtColor(f.astype(np.float32), cv2.COLOR_RGB2HSV)  # H 0..360, S e V 0..1
+    sat = hsv[..., 1]
+    k = ss(.06, .22, sat) * (1 - .6 * sat)
+    hsv[..., 1] = np.clip(sat * (1 + .36 * k), 0, 1)
+    return cv2.cvtColor(hsv, cv2.COLOR_HSV2RGB)
 
-def detalhe(img):
-    lab = cv2.cvtColor(img, cv2.COLOR_BGR2LAB)
+def detalhe(f):
+    # nitidez só nas bordas de verdade (paredes lisas não ganham manchas)
+    lab = cv2.cvtColor(f.astype(np.float32), cv2.COLOR_RGB2LAB)  # L 0..100
     L = lab[..., 0]
-    cl = cv2.createCLAHE(clipLimit=1.6, tileGridSize=(8, 8)).apply(L)
-    L2 = cv2.addWeighted(L, .6, cl, .4, 0)  # contraste local leve ("clareza")
-    blur = cv2.GaussianBlur(L2, (0, 0), 1.6)
-    L3 = cv2.addWeighted(L2, 1.55, blur, -.55, 0)  # nitidez só na luz (sem halo colorido)
-    lab[..., 0] = L3
-    return cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
+    d = L - cv2.GaussianBlur(L, (0, 0), 1.4)
+    borda = ss(.6, 2.2, np.abs(cv2.GaussianBlur(d, (0, 0), 1.0)))
+    lab[..., 0] = np.clip(L + .7 * d * borda, 0, 100)
+    return np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB), 0, 1)
 
 def tratar(src, dst, endireitar=True):
     img = cv2.imread(src, cv2.IMREAD_COLOR)
-    img = cv2.fastNlMeansDenoisingColored(img, None, 3, 3, 7, 21)
+    img = cv2.fastNlMeansDenoisingColored(img, None, 2, 2, 7, 21)   # tira só o chiado da compressão
     info = None
     if endireitar: img, info = endireita(img)
-    img = cor(img)
-    img = detalhe(img)
-    cv2.imwrite(dst, img, [cv2.IMWRITE_JPEG_QUALITY, 93, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])
+    f = img[..., ::-1].astype(np.float32) / 255.0
+    f = detalhe(cor(f))
+    rnd = np.random.default_rng(7).normal(0, .45, f.shape).astype(np.float32)  # grão finíssimo: some com as faixas
+    out = np.clip(f * 255 + rnd + .5, 0, 255).astype(np.uint8)[..., ::-1]
+    cv2.imwrite(dst, out, [cv2.IMWRITE_JPEG_QUALITY, 93, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])
     return info
 
 if __name__ == '__main__':
