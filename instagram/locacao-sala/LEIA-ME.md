@@ -7,7 +7,7 @@
 ## Legenda (copiar)
 
 Sala para locação em Mauá - SP ✨
-Espaço pronto para profissionais de estética e bem-estar, dentro do Studio La Rocha: maca e mesa de atendimento, sem aluguel fixo. Você paga uma parte de cada procedimento e combina os dias com a nossa agenda.
+Espaço pronto para profissionais de estética e bem-estar, dentro do Studio La Rocha: maca e mesa de atendimento, água e luz inclusas, sem aluguel fixo. Você paga uma parte de cada procedimento e combina os dias com a nossa agenda.
 Chame no WhatsApp (11) 96768-2546 💬
 #salaparalocacao #esteticamaua #bemestar #maua #studiolarocha
 
@@ -20,5 +20,5 @@ Chame no WhatsApp (11) 96768-2546 💬
 ## Antes de postar
 
 1. A Sandra respondeu "sim" para postar (29/12, pelo Kevin).
-2. "Água e luz inclusas" saiu do post (não foi confirmado); entrou "Sem aluguel fixo".
+2. "Água e luz inclusas" confirmado pelo Kevin (29/12); junto com "Sem aluguel fixo" e "Maca e mesa".
 3. Resposta pronta no WhatsApp Business: `/aluguel` (em `../../whatsapp/LEIA-ME.txt`).
