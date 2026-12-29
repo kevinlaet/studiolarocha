@@ -25,6 +25,8 @@ Chame no WhatsApp (11) 96768-2546 💬
 
 ## Story (`story-sala-para-locacao.png`, 2160x3840)
 
+Fotos (escolha do Kevin, 29/12): grande = `sala-2401` (maca com a mesa e as poltronas); miniaturas = `sala-2402` e `sala-2412` (sala inteira).
+
 1. Poste a imagem no story do @studiolarocha.
 2. Cole a figurinha **LINK** em cima do quadro tracejado (ele fica escondido embaixo dela).
    - Texto da figurinha: `Chamar no WhatsApp`
