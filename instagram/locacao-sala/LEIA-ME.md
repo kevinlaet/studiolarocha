@@ -22,3 +22,26 @@ Chame no WhatsApp (11) 96768-2546 💬
 1. A Sandra respondeu "sim" para postar (29/12, pelo Kevin).
 2. "Água e luz inclusas" confirmado pelo Kevin (29/12); junto com "Sem aluguel fixo" e "Maca e mesa".
 3. Resposta pronta no WhatsApp Business: `/aluguel` (em `../../whatsapp/LEIA-ME.txt`).
+
+## Story (`story-sala-para-locacao.png`, 2160x3840)
+
+1. Poste a imagem no story do @studiolarocha.
+2. Cole a figurinha **LINK** em cima do quadro tracejado (ele fica escondido embaixo dela).
+   - Texto da figurinha: `Chamar no WhatsApp`
+   - Link (copiar):
+
+```
+https://wa.me/5511967682546?text=Oi%2C%20Sandra%21%20Vim%20pelo%20Instagram%20do%20Studio%20La%20Rocha%20e%20tenho%20interesse%20na%20sala%20para%20loca%C3%A7%C3%A3o.
+```
+
+   A mensagem que chega para a Sandra: "Oi, Sandra! Vim pelo Instagram do Studio La Rocha e tenho interesse na sala para locação."
+3. Depois, salve o story no destaque do salão (ex.: "Salão").
+
+## Carrossel de 2 telas
+
+1. `carrossel-1-sala-para-locacao.png` (capa: foto da sala + "Veja como funciona")
+2. `carrossel-2-como-funciona.png` (sem aluguel fixo · dias combinados · maca, mesa, água e luz + WhatsApp)
+
+Legenda: a mesma do post (acima). Poste as duas juntas, na ordem 1 → 2.
+
+Fonte do story e do carrossel: `../fonte/locacao-sala-story-carrossel.html`; gerar com `NODE_PATH=$(npm root -g) node exportar-locacao-sala-story-carrossel.cjs` (dentro de `fonte/`).
