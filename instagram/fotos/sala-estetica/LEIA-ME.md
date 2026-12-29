@@ -2,6 +2,8 @@
 
 13 fotos reais da sala (maca, mesa com 2 poltronas, parede rosa, porta de correr). Já giradas na posição certa, sem dados de localização. Use nos criativos do salão e da Amanda.
 
+**`tratadas/`**: as mesmas 13 com um tratamento leve (cores mais vivas, luz um pouco mais quente, brancos continuam brancos, nitidez leve; nada do ambiente foi mudado). Use estas nos posts. Para refazer: `python3 ../../fonte/tratar-fotos.py . tratadas` (dentro desta pasta).
+
 | Foto | O que mostra | Uso |
 |---|---|---|
 | `sala-2412` | Sala inteira, porta fechada | **Melhor para mostrar o espaço** |
